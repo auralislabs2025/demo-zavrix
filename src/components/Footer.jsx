@@ -24,7 +24,7 @@ const offices = [
 
 export default function Footer() {
   return (
-    <footer id="contact" className="bg-navy text-white">
+    <footer className="bg-navy text-white">
       <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16 lg:py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-12 lg:gap-8">
           {/* Brand & Contact */}
